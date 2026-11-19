@@ -1,7 +1,5 @@
 # Yusuf KEF
 
-## Featured project
-
 ### [Search Memory MCP](https://github.com/kefyusuf/search-memory-mcp)
 
 An offline-first MCP server for web search, content fetching, semantic retrieval and persistent memory. Built with TypeScript, SQLite and local AI models.
