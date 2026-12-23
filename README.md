@@ -17,9 +17,7 @@ A full-stack support CRM using **Laravel, React, TypeScript, PostgreSQL and Redi
 - **Delivery evidence:** 107 backend tests, 67 frontend tests, self-hosted CI and an isolated PostgreSQL restore drill, verified on 2026-12-23.
 - **Demo scope:** synthetic contacts and an offline provider; suggestions remain subject to operator review.
 
-**TR:** Müşteri ve destek taleplerini yöneten; sürüm kontrolü, asenkron analiz ve Docker demosu içeren full-stack CRM.
-
-[Project story, CV copy and interview pitch — EN / TR](projects/mini-crm-ai-ops.md) · [Source repository — private, access required](https://github.com/kefyusuf/mini-crm-ai-ops)
+[Project story, CV copy and interview pitch](projects/mini-crm-ai-ops.md) · [Source repository — private, access required](https://github.com/kefyusuf/mini-crm-ai-ops)
 
 | Operator workspace | Completed synthetic analysis |
 | --- | --- |
